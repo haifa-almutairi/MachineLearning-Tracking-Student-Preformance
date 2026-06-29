@@ -166,31 +166,6 @@ All three models achieved similar accuracy (~85–86%), but this was misleading:
 
 **Key takeaway:** Accuracy alone is not a reliable metric on imbalanced datasets. A model can look strong on accuracy while completely failing at its actual purpose — identifying at-risk students.
 
----
-
-## Figures
-
-`![Loading the dataset](docs/images/fig1-load-dataset.png)`
-`![First rows of the dataset](docs/images/fig2-first-rows.png)`
-`![Dataset information and structure](docs/images/fig3-dataset-info.png)`
-`![Statistical summary of student scores](docs/images/fig4-stat-summary.png)`
-`![Creating the average score and target column](docs/images/fig5-target-creation.png)`
-`![Pairplot of math, reading, writing scores](docs/images/fig6-pairplot.png)`
-`![One-hot encoding categorical variables](docs/images/fig7-one-hot-encoding.png)`
-`![Train-test split code](docs/images/fig8-train-test-split.png)`
-`![Feature scaling using StandardScaler](docs/images/fig9-feature-scaling.png)`
-`![Logistic Regression evaluation output](docs/images/fig10-logreg-eval.png)`
-`![Random Forest evaluation output](docs/images/fig11-rf-eval.png)`
-`![Gradient Boosting evaluation output](docs/images/fig12-gb-eval.png)`
-`![Model accuracy comparison chart](docs/images/fig13-accuracy-comparison.png)`
-`![GridSearchCV hyperparameter tuning output](docs/images/fig14-gridsearch-output.png)`
-`![Confusion matrix for Logistic Regression](docs/images/fig15-confusion-logreg.png)`
-`![Confusion matrix for Random Forest](docs/images/fig16-confusion-rf.png)`
-`![Confusion matrix for Gradient Boosting](docs/images/fig17-confusion-gb.png)`
-
-> Add the notebook screenshots/plots to `docs/images/` using the filenames above (Figures 1–17, in the order they appear in the report). Once the files exist in the repo, the placeholders will render automatically on GitHub.
-
----
 
 ## Future Improvements
 
